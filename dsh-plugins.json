@@ -1,0 +1,35 @@
+{
+  "format": "dsh-plugin-manifest",
+  "version": 1,
+  "generatedAt": "2026-08-16T17:10:53.176Z",
+  "dsh": {
+    "version": "v24.19.0",
+    "profile": "web"
+  },
+  "plugins": [
+    {
+      "name": "@dsh-local/about",
+      "spec": "github:cdllang/dsh-about",
+      "commit": "aa006174cc7fb52feda4dc5bd19450e59d81a24d",
+      "version": "0.1.0",
+      "npm": null,
+      "repo": "https://github.com/cdllang/dsh-about"
+    },
+    {
+      "name": "dsh-plugin-manager-plus",
+      "spec": "github:cdllang/dsh-plugin-manager-plus",
+      "commit": null,
+      "version": "0.1.0",
+      "npm": null,
+      "repo": "https://github.com/cdllang/dsh-plugin-manager-plus"
+    },
+    {
+      "name": "dsh-profile",
+      "spec": "github:cdllang/dsh-profile-plugin",
+      "commit": null,
+      "version": "1.0.0",
+      "npm": null,
+      "repo": "https://github.com/cdllang/dsh-profile-plugin"
+    }
+  ]
+}
